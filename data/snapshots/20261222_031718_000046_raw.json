@@ -1,0 +1,38 @@
+{
+  "image": "20261222_031718_000046_raw.png",
+  "sheet": "10x10",
+  "condition": "normal",
+  "manual": true,
+  "corners": [
+    [
+      498.5,
+      115.58000183105469
+    ],
+    [
+      777.4199829101562,
+      107.5
+    ],
+    [
+      790.0,
+      385.1700134277344
+    ],
+    [
+      502.9200134277344,
+      393.5799865722656
+    ]
+  ],
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    "ELSBKQGBCN",
+    "NGCHCERNBS",
+    "DHDUUSRBSS",
+    "MBHEBRMNEJ",
+    "CAMERAROEN",
+    "PERDTESIJL",
+    "IRVRTFDSSS",
+    "XUILGLDIRW",
+    "EXICSBTVGP",
+    "LFVRRENROC"
+  ]
+}

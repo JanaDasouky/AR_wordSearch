@@ -1,0 +1,44 @@
+{
+  "image": "example15_000180_raw.png",
+  "sheet": "16x16",
+  "condition": "blur",
+  "manual": true,
+  "corners": [
+    [
+      457.0,
+      137.0800018310547
+    ],
+    [
+      686.5,
+      150.4199981689453
+    ],
+    [
+      695.1699829101562,
+      364.75
+    ],
+    [
+      468.5799865722656,
+      378.5799865722656
+    ]
+  ],
+  "rows": 16,
+  "cols": 16,
+  "grid": [
+    "IYENVIMERQSPWKCI",
+    "BLEVELZWFNCIAUCZ",
+    "ICYTHCIDOAKRNITE",
+    "BQHWGRADIENTHDFI",
+    "BFPGJSOBELUPRAWJ",
+    "QYAGJOQYVFILZTAI",
+    "BARAXQNRGQCPEHOD",
+    "VUGNVNPRDOMMQJWG",
+    "HKOGAWXLNUPEMLBE",
+    "ACMCUXOTILNFBCVM",
+    "QVOJTHOHAWJBOFFI",
+    "OAHISULTKRKHBJGL",
+    "FAKERMECPIQUGHQY",
+    "ACRICEMSBMAJJUHC",
+    "SHQYEHISTOGRAMVW",
+    "TZTMYKXPEJXTUEBW"
+  ]
+}

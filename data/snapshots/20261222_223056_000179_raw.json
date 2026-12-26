@@ -1,0 +1,38 @@
+{
+  "image": "20261222_223056_000179_raw.png",
+  "sheet": "10x10",
+  "condition": "rotation",
+  "manual": true,
+  "corners": [
+    [
+      584.08,
+      197.67
+    ],
+    [
+      848.6,
+      253.0
+    ],
+    [
+      787.08,
+      510.67
+    ],
+    [
+      532.17,
+      462.25
+    ]
+  ],
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    "LEXIPCMDNE",
+    "FXUREABHGL",
+    "VIIVRMHDCS",
+    "RCLRDEEUHB",
+    "RSGTTRBUCK",
+    "EBLFEARSEQ",
+    "NTDDSRMRRG",
+    "RVISIONBNB",
+    "OGRSJEESBC",
+    "CPWSLNJSSN"
+  ]
+}

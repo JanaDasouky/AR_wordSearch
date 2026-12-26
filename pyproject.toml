@@ -1,0 +1,14 @@
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ar-wordsearch"
+version = "0.1.0"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ar_wordsearch*"]

@@ -1,0 +1,6 @@
+frame,rejected,reason
+table,True,no grid
+noise,True,no grid
+text page,True,no grid
+chessboard,True,rows/cols not trusted
+empty box,True,no grid

@@ -1,0 +1,36 @@
+{
+  "image": "20261224_124449_000069_raw.png",
+  "sheet": "8x8",
+  "condition": "normal",
+  "manual": true,
+  "corners": [
+    [
+      499.0,
+      132.5800018310547
+    ],
+    [
+      776.5800170898438,
+      122.33000183105469
+    ],
+    [
+      805.5,
+      396.3299865722656
+    ],
+    [
+      506.9200134277344,
+      414.0
+    ]
+  ],
+  "rows": 8,
+  "cols": 8,
+  "grid": [
+    "NEPXWUYO",
+    "CRYBAZEH",
+    "SEBUWDJE",
+    "UIYCQOUN",
+    "WYDEAGDC",
+    "JQSSPTGM",
+    "IHZUTAAA",
+    "RJONIKMU"
+  ]
+}

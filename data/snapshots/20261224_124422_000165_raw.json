@@ -1,0 +1,44 @@
+{
+  "image": "20261224_124422_000165_raw.png",
+  "sheet": "16x16",
+  "condition": "far",
+  "manual": true,
+  "corners": [
+    [
+      494.0799865722656,
+      147.0
+    ],
+    [
+      720.0,
+      144.3300018310547
+    ],
+    [
+      734.3300170898438,
+      364.0799865722656
+    ],
+    [
+      513.75,
+      381.4200134277344
+    ]
+  ],
+  "rows": 16,
+  "cols": 16,
+  "grid": [
+    "IYENVIMERQSPWKCI",
+    "BLEVELZWFNCIAUCZ",
+    "ICYTHCIDOAKRNITE",
+    "BQHWGRADIENTHDFI",
+    "BFPGJSOBELUPRAWJ",
+    "QYAGJOQYVFILZTAI",
+    "BARAXQNRGQCPEHOD",
+    "VUGNVNPRDOMMQJWG",
+    "HKOGAWXLNUPEMLBE",
+    "ACMCUXOTILNFBCVM",
+    "QVOJTHOHAWJBOFFI",
+    "OAHISULTKRKHBJGL",
+    "FAKERMECPIQUGHQY",
+    "ACRICEMSBMAJJUHC",
+    "SHQYEHISTOGRAMVW",
+    "TZTMYKXPEJXTUEBW"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "image": "example17_000205_raw.png",
+  "sheet": "8x8",
+  "condition": "tilt",
+  "manual": true,
+  "corners": [
+    [
+      555.83,
+      230.33
+    ],
+    [
+      779.17,
+      219.25
+    ],
+    [
+      797.25,
+      451.5
+    ],
+    [
+      601.25,
+      530.5
+    ]
+  ],
+  "rows": 8,
+  "cols": 8,
+  "grid": [
+    "RIJWUSCN",
+    "JHQYIERE",
+    "OZSDYBYP",
+    "NUSECUBX",
+    "ITPAQWAW",
+    "KATGODZU",
+    "MAGDUJEY",
+    "UAMCNEHO"
+  ]
+}

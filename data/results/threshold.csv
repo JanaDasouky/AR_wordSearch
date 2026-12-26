@@ -1,0 +1,7 @@
+light,method,ink_iou,letters_in_grid
+uniform,otsu,1.0,100
+uniform,adaptive,0.9544358868834146,100
+gradient,otsu,0.18345590841756873,60
+gradient,adaptive,0.9580233269523001,100
+gradient+shadow,otsu,0.11772959977778735,36
+gradient+shadow,adaptive,0.9086639126252052,101

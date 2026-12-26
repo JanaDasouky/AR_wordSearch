@@ -1,0 +1,40 @@
+{
+  "image": "20261224_124403_000183_raw.png",
+  "sheet": "12x12",
+  "condition": "rotation",
+  "manual": true,
+  "corners": [
+    [
+      622.0,
+      137.25
+    ],
+    [
+      820.0,
+      286.33
+    ],
+    [
+      641.17,
+      492.75
+    ],
+    [
+      454.08,
+      318.42
+    ]
+  ],
+  "rows": 12,
+  "cols": 12,
+  "grid": [
+    "ALCBDFDLPCAA",
+    "HEOXMORIDJQR",
+    "VNRRMCAMERAW",
+    "HRNVUGEUDPFE",
+    "EEEUMLSELPWL",
+    "FKRTMCBMERPM",
+    "CATQRGATXEIA",
+    "EJEWZBDGITXT",
+    "HILGVMBCPLKC",
+    "MFREDUTAPIXH",
+    "VSNKYEKTLFDQ",
+    "LPESOPDLTOEG"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "frames": 467,
+  "detect_ratio": 0.07494646680942184,
+  "states": {
+    "LOCK": 4,
+    "READ": 5,
+    "TRACK": 458
+  },
+  "median_fps": 47.00485076790177,
+  "p5_fps": 24.433150897845632,
+  "mean_reproj_error": 0.054441324642586914,
+  "detect_calls": 35,
+  "blur_skipped": 0,
+  "occ_skipped": 0,
+  "replacements": 0,
+  "rereads": 4
+}

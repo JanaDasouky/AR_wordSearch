@@ -1,0 +1,6 @@
+features,right,of,accuracy
+NCC only,3718,4320,0.8606
+NCC + aspect ratio,3731,4320,0.8637
+NCC + holes,3713,4320,0.8595
+NCC + gradient,3796,4320,0.8787
+NCC + gradient + holes,3792,4320,0.8778

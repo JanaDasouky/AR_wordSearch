@@ -1,0 +1,5 @@
+filter,found,of
+gaussian 3,59,64
+gaussian 5,61,64
+median 3,48,64
+median 5,5,64

@@ -1,0 +1,40 @@
+{
+  "image": "example13_000062_raw.png",
+  "sheet": "12x16",
+  "condition": "far",
+  "manual": true,
+  "corners": [
+    [
+      518.9199829101562,
+      208.3300018310547
+    ],
+    [
+      710.9199829101562,
+      207.8300018310547
+    ],
+    [
+      723.0800170898438,
+      344.0799865722656
+    ],
+    [
+      523.5,
+      352.3299865722656
+    ]
+  ],
+  "rows": 12,
+  "cols": 16,
+  "grid": [
+    "AOJOCQOIMGGCSCEX",
+    "QPILETUQIDNOISIV",
+    "WTLHPPMAFAPVOMJX",
+    "EINLMKDKAKYKMDGW",
+    "ACXJILCMMSCLNYIB",
+    "IADBVJUEHINQKGYL",
+    "ZLNAZYUMRRGXCBFX",
+    "NOPROJECTIONTYLE",
+    "UJPBREFPNKJJIXOX",
+    "UIMUHJOVERLAYPWR",
+    "RANSACVTRACKINGM",
+    "DFUFCGQZPRHOKYON"
+  ]
+}

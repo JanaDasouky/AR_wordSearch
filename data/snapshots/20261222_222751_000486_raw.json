@@ -1,0 +1,38 @@
+{
+  "image": "20261222_222751_000486_raw.png",
+  "sheet": "10x10",
+  "condition": "low light",
+  "manual": true,
+  "corners": [
+    [
+      460.3,
+      103.1
+    ],
+    [
+      983.17,
+      80.0
+    ],
+    [
+      979.17,
+      591.92
+    ],
+    [
+      475.92,
+      619.25
+    ]
+  ],
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    "LEXIPCMDNE",
+    "FXUREABHGL",
+    "VIIVRMHDCS",
+    "RCLRDEEUHB",
+    "RSGTTRBUCK",
+    "EBLFEARSEQ",
+    "NTDDSRMRRG",
+    "RVISIONBNB",
+    "OGRSJEESBC",
+    "CPWSLNJSSN"
+  ]
+}

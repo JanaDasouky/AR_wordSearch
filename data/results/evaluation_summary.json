@@ -1,0 +1,27 @@
+{
+  "real_snapshots": {
+    "samples": 34,
+    "visible_cells": 3331,
+    "errors": 1,
+    "accuracy": 0.9997,
+    "letters_covered": 24,
+    "letters_missing": ["Y", "Z"]
+  },
+  "test_fonts": ["verdana", "tahoma", "georgia", "trebuc", "consola"],
+  "false_positives": {
+    "random_grid": {
+      "checked": 480,
+      "false_found": 0,
+      "false_unsure": 0,
+      "words": {},
+      "rate": 0.0
+    },
+    "near_miss": {
+      "checked": 360,
+      "false_found": 0,
+      "false_unsure": 0,
+      "words": {},
+      "rate": 0.0
+    }
+  }
+}

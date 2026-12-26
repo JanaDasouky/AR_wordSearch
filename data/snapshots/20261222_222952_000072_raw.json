@@ -1,0 +1,38 @@
+{
+  "image": "20261222_222952_000072_raw.png",
+  "sheet": "10x10",
+  "condition": "far",
+  "manual": true,
+  "corners": [
+    [
+      541.3300170898438,
+      255.4199981689453
+    ],
+    [
+      709.3300170898438,
+      246.4199981689453
+    ],
+    [
+      721.1699829101562,
+      412.9200134277344
+    ],
+    [
+      549.5,
+      423.25
+    ]
+  ],
+  "rows": 10,
+  "cols": 10,
+  "grid": [
+    "ELSBKQGBCN",
+    "NGCHCERNBS",
+    "DHDUUSRBSS",
+    "MBHEBRMNEJ",
+    "CAMERAROEN",
+    "PERDTESIJL",
+    "IRVRTFDSSS",
+    "XUILGLDIRW",
+    "EXICSBTVGP",
+    "LFVRRENROC"
+  ]
+}

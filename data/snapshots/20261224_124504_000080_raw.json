@@ -1,0 +1,36 @@
+{
+  "image": "20261224_124504_000080_raw.png",
+  "sheet": "8x8",
+  "condition": "rotation",
+  "manual": true,
+  "corners": [
+    [
+      461.0,
+      260.92
+    ],
+    [
+      712.33,
+      105.42
+    ],
+    [
+      855.5,
+      347.6
+    ],
+    [
+      645.5,
+      522.25
+    ]
+  ],
+  "rows": 8,
+  "cols": 8,
+  "grid": [
+    "RIJWUSCN",
+    "JHQYIERE",
+    "OZSDYBYP",
+    "NUSECUBX",
+    "ITPAQWAW",
+    "KATGODZU",
+    "MAGDUJEY",
+    "UAMCNEHO"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "image": "example_2.jpg",
+  "condition": "clean",
+  "corners": [
+    [
+      449.25,
+      138.1199951171875
+    ],
+    [
+      889.4600219726562,
+      204.6699981689453
+    ],
+    [
+      837.9099731445312,
+      674.5399780273438
+    ],
+    [
+      362.1600036621094,
+      598.6099853515625
+    ]
+  ],
+  "rows": 12,
+  "cols": 12,
+  "grid": [
+    "MQLEXVGIOCAH",
+    "TOADICWPNOAQ",
+    "UXNSCLYBGRZB",
+    "SLIVFATGXNLS",
+    "YOLSJVMKSECP",
+    "NFWPSEZEORVU",
+    "FFZFRKGVRXQL",
+    "GLEXIPSDIADE",
+    "CDNBSISREISN",
+    "KDLJRJTYORGR",
+    "IEDTZADWZPHE",
+    "KREXMFILTERK"
+  ]
+}

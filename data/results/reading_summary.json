@@ -1,0 +1,40 @@
+{
+  "test_fonts": ["consola", "georgia", "tahoma", "trebuc", "verdana"],
+  "cells": 8640,
+  "accuracy_ncc_only": 0.9975,
+  "accuracy_ncc_aspect": 0.9975,
+  "accuracy_ncc_holes": 0.9975,
+  "accuracy_ncc_gradient": 0.9975,
+  "accuracy_final_with_pairs": 0.9975,
+  "accuracy_by_condition": {
+    "clean": 1.0,
+    "noise": 1.0,
+    "blur": 1.0,
+    "motion": 0.9847,
+    "shadow": 1.0,
+    "tilt": 1.0
+  },
+  "top_confusions": {
+    "U->L": 10,
+    "V->X": 5,
+    "A->X": 5,
+    "W->M": 2
+  },
+  "errors_with_low_confidence": 0.273,
+  "end_to_end": {
+    "found": 372,
+    "unsure": 46,
+    "missed": 2,
+    "false_positive": 0,
+    "wrong_orientation": 0,
+    "trials": 60,
+    "present_total": 420,
+    "absent_total": 180
+  },
+  "timing": {
+    "grid": "16x16",
+    "words": 10,
+    "read_4_orientations_ms_median": 327.0,
+    "search_ms_median": 3.6
+  }
+}

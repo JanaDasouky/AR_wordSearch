@@ -1,0 +1,40 @@
+{
+  "image": "20261224_124355_000082_raw.png",
+  "sheet": "12x12",
+  "condition": "shadow",
+  "manual": true,
+  "corners": [
+    [
+      496.4200134277344,
+      98.0
+    ],
+    [
+      777.5800170898438,
+      100.41999816894531
+    ],
+    [
+      794.25,
+      374.5799865722656
+    ],
+    [
+      496.5,
+      382.0799865722656
+    ]
+  ],
+  "rows": 12,
+  "cols": 12,
+  "grid": [
+    "LVMHECFEHVHA",
+    "PSFIJAKERNEL",
+    "ENRLETRENROC",
+    "SKEGWQTUVRXB",
+    "OYDVZRMMUMMD",
+    "PEUMBGCLGCOF",
+    "DKTBDABSEARD",
+    "LTACGTMEUMIL",
+    "TLPPIXELDEDP",
+    "OFILTERPPRJC",
+    "EDXKXIPWFAQA",
+    "GQHCTAMLEWRA"
+  ]
+}
